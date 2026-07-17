@@ -1,0 +1,1 @@
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_lineas_image/target/debug/raylib_lineas_image: /home/kriscg/Graficas_computadoras_ejercicios/raylib_lineas_image/src/framebuster.rs /home/kriscg/Graficas_computadoras_ejercicios/raylib_lineas_image/src/line.rs /home/kriscg/Graficas_computadoras_ejercicios/raylib_lineas_image/src/main.rs

@@ -1,0 +1,13 @@
+prefix=/home/kriscg/Graficas_computadoras_ejercicios/raylib_lineas_image/target/debug/build/raylib-sys-7964e70a2003e60a/out
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: raylib
+Description: A simple and easy-to-use library to enjoy videogames programming
+URL: https://github.com/raysan5/raylib
+Version: 6.0.0
+Libs: -L"${libdir}" -lraylib 
+Libs.private: 
+Requires.private: 
+Cflags: -I"${includedir}"
