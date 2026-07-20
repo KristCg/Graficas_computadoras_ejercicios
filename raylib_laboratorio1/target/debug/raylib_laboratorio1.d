@@ -1,0 +1,1 @@
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio1/target/debug/raylib_laboratorio1: /home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio1/src/framebuffer.rs /home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio1/src/main.rs /home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio1/src/poligons.rs

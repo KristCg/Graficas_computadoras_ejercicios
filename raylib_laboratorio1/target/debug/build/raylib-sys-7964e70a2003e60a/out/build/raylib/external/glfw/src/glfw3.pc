@@ -1,0 +1,13 @@
+prefix=/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio1/target/debug/build/raylib-sys-7964e70a2003e60a/out
+exec_prefix=${prefix}
+includedir=/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio1/target/debug/build/raylib-sys-7964e70a2003e60a/out/include
+libdir=/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio1/target/debug/build/raylib-sys-7964e70a2003e60a/out/lib
+
+Name: GLFW
+Description: A multi-platform library for OpenGL, window and input
+Version: 3.4.0
+URL: https://www.glfw.org/
+Requires.private: 
+Libs: -L${libdir} -lglfw3
+Libs.private:  -lrt -lm -ldl
+Cflags: -I${includedir}
