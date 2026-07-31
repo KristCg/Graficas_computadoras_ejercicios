@@ -1,0 +1,11 @@
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/lib/libraylib.a
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/include/raylib.h
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/include/rcamera.h
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/include/rlgl.h
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/include/raymath.h
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/lib/pkgconfig/raylib.pc
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/lib/cmake/raylib/raylib-config-version.cmake
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/lib/cmake/raylib/raylib-config-version.cmake
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/lib/cmake/raylib/raylib-config.cmake
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/lib/cmake/raylib/raylib-targets.cmake
+/home/kriscg/Graficas_computadoras_ejercicios/raylib_laboratorio2/target/debug/build/raylib-sys-d00457d2d23ad616/out/lib/cmake/raylib/raylib-targets-debug.cmake
